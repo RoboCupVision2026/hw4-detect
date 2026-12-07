@@ -1,0 +1,84 @@
+{
+ "model": "yolo11x.pt (COCO 80 classes, zero-shot)",
+ "bottle_ap50": 0.9401,
+ "bottle_ap50_95": 0.856,
+ "n_bottle_gt": 132,
+ "n_test_images": 272,
+ "per_class_localization_hit": {
+  "easternleaves_big": [
+   1.0,
+   20,
+   20
+  ],
+  "easternleaves_small": [
+   1.0,
+   20,
+   20
+  ],
+  "fish_silverpackage": [
+   1.0,
+   20,
+   20
+  ],
+  "fish_yellowpackage": [
+   1.0,
+   20,
+   20
+  ],
+  "iceredtea_1L": [
+   1.0,
+   20,
+   20
+  ],
+  "iceredtea_500ml": [
+   1.0,
+   20,
+   20
+  ],
+  "kuangquanshui_blue": [
+   1.0,
+   20,
+   20
+  ],
+  "kuangquanshui_green": [
+   1.0,
+   20,
+   20
+  ],
+  "latiao_big": [
+   1.0,
+   20,
+   20
+  ],
+  "latiao_small": [
+   1.0,
+   20,
+   20
+  ],
+  "milk_bottle": [
+   1.0,
+   12,
+   12
+  ],
+  "milk_box": [
+   0.85,
+   17,
+   20
+  ],
+  "noodles_bag": [
+   0.85,
+   17,
+   20
+  ],
+  "noodles_pail": [
+   1.0,
+   20,
+   20
+  ]
+ },
+ "cup_on_noodles_pail": {
+  "hit": 5,
+  "total": 20,
+  "rate": 0.25
+ }
+}

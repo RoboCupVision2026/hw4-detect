@@ -1,0 +1,14 @@
+# 训练产物
+runs/
+*.cache
+*.pt
+!weights/*.pt
+
+# 实验中间权重（只保留 results 里的 json/csv/png）
+E*/results/**/weights/
+E*/results/**/*.onnx
+
+# Python
+__pycache__/
+*.pyc
+.venv/

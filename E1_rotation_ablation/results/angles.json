@@ -1,0 +1,23 @@
+[
+ {
+  "tag": "E1_deg0_upright",
+  "map50_all": 0.9286,
+  "horizontal": 0.75,
+  "tilted": 1.0,
+  "upright": 1.0
+ },
+ {
+  "tag": "E1_deg180_upright",
+  "map50_all": 0.9204,
+  "horizontal": 0.75,
+  "tilted": 1.0,
+  "upright": 1.0
+ },
+ {
+  "tag": "E1_deg90_upright",
+  "map50_all": 0.9201,
+  "horizontal": 0.75,
+  "tilted": 1.0,
+  "upright": 1.0
+ }
+]

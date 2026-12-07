@@ -1,0 +1,10 @@
+{
+ "model": "yolo11m",
+ "params_m": 20.06,
+ "map50": 1.0,
+ "map50_95": 0.9925,
+ "precision": 0.9948,
+ "recall": 1.0,
+ "speed_ms": 6.17,
+ "weights": "E2_yolo_arch/results/E2_yolo11m/weights/last.pt"
+}

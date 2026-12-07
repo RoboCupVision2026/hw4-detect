@@ -1,0 +1,62 @@
+[
+ {
+  "model": "yolo11n",
+  "params_m": 2.61,
+  "map50": 1.0,
+  "map50_95": 0.9941,
+  "precision": 0.9962,
+  "recall": 0.9949,
+  "speed_ms": 2.05,
+  "weights": "E2_yolo_arch/results/E2_yolo11n/weights/last.pt"
+ },
+ {
+  "model": "yolo11s",
+  "params_m": 9.43,
+  "map50": 1.0,
+  "map50_95": 0.9994,
+  "precision": 0.9974,
+  "recall": 1.0,
+  "speed_ms": 2.89,
+  "weights": "E2_yolo_arch/results/E2_yolo11s/weights/last.pt"
+ },
+ {
+  "model": "yolo11m",
+  "params_m": 20.06,
+  "map50": 1.0,
+  "map50_95": 0.9925,
+  "precision": 0.9948,
+  "recall": 1.0,
+  "speed_ms": 6.17,
+  "weights": "E2_yolo_arch/results/E2_yolo11m/weights/last.pt"
+ },
+ {
+  "model": "yolov8n",
+  "params_m": 3.14,
+  "map50": 1.0,
+  "map50_95": 0.9941,
+  "precision": 0.9975,
+  "recall": 0.9955,
+  "speed_ms": 4.03,
+  "weights": "E2_yolo_arch/results/E2_yolov8n/weights/last.pt"
+ },
+ {
+  "model": "yolov8s",
+  "params_m": 11.14,
+  "map50": 1.0,
+  "map50_95": 0.9926,
+  "precision": 0.9937,
+  "recall": 0.9984,
+  "speed_ms": 2.42,
+  "weights": "E2_yolo_arch/results/E2_yolov8s/weights/last.pt"
+ },
+ {
+  "model": "yolov8m",
+  "params_m": 25.86,
+  "map50": 1.0,
+  "map50_95": 0.9985,
+  "precision": 0.9934,
+  "recall": 0.9968,
+  "speed_ms": 5.08,
+  "weights": "E2_yolo_arch/results/E2_yolov8m/weights/last.pt"
+ }
+]
