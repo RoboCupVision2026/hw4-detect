@@ -1,0 +1,18 @@
+train: images/train
+val: images/val
+test: images/test
+names:
+  0: easternleaves_big
+  1: easternleaves_small
+  2: fish_silverpackage
+  3: fish_yellowpackage
+  4: iceredtea_1L
+  5: iceredtea_500ml
+  6: kuangquanshui_blue
+  7: kuangquanshui_green
+  8: latiao_big
+  9: latiao_small
+  10: milk_bottle
+  11: milk_box
+  12: noodles_bag
+  13: noodles_pail

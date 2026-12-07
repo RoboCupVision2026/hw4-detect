@@ -1,0 +1,6 @@
+{
+ "model": "yolo11s.pt",
+ "map50": 1.0,
+ "map50_95": 0.9972,
+ "weights": "E3_four_chains/results/coarse_best.pt"
+}

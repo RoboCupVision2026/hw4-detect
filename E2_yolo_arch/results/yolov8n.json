@@ -1,0 +1,10 @@
+{
+ "model": "yolov8n",
+ "params_m": 3.14,
+ "map50": 1.0,
+ "map50_95": 0.9941,
+ "precision": 0.9975,
+ "recall": 0.9955,
+ "speed_ms": 4.03,
+ "weights": "E2_yolo_arch/results/E2_yolov8n/weights/last.pt"
+}

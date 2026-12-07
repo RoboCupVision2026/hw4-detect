@@ -1,0 +1,7 @@
+{
+ "tag": "deg0",
+ "degrees": 0.0,
+ "map50": 1.0,
+ "map50_95": 0.9981,
+ "weights": "E1_rotation_ablation/results/E1_deg0/weights/last.pt"
+}

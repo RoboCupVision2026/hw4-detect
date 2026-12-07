@@ -1,0 +1,7 @@
+{
+ "tag": "deg180_upright",
+ "degrees": 180.0,
+ "map50": 0.924,
+ "map50_95": 0.8701,
+ "weights": "E1_rotation_ablation/results/E1_deg180_upright/weights/last.pt"
+}

@@ -1,0 +1,391 @@
+{
+ "best_val_acc": 1.0,
+ "per_family_val_acc": {
+  "easternleaves": 1.0,
+  "fish": 1.0,
+  "iceredtea": 1.0,
+  "kuangquanshui": 1.0,
+  "latiao": 1.0,
+  "milk": 1.0,
+  "noodles": 1.0
+ },
+ "confusion": [
+  [
+   20,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   20,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   20,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0,
+   20,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0,
+   0,
+   20,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0,
+   0,
+   0,
+   20,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   20,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   20,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   20,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   20,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   13,
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   20,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   20,
+   0
+  ],
+  [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   20
+  ]
+ ],
+ "history": [
+  {
+   "epoch": 1,
+   "train_loss": 0.8413,
+   "train_acc": 0.8711,
+   "val_acc": 0.9048
+  },
+  {
+   "epoch": 2,
+   "train_loss": 0.3541,
+   "train_acc": 1.0,
+   "val_acc": 1.0
+  },
+  {
+   "epoch": 3,
+   "train_loss": 0.3343,
+   "train_acc": 1.0,
+   "val_acc": 1.0
+  },
+  {
+   "epoch": 4,
+   "train_loss": 0.3257,
+   "train_acc": 1.0,
+   "val_acc": 0.9963
+  },
+  {
+   "epoch": 5,
+   "train_loss": 0.3213,
+   "train_acc": 1.0,
+   "val_acc": 0.9963
+  },
+  {
+   "epoch": 6,
+   "train_loss": 0.3183,
+   "train_acc": 1.0,
+   "val_acc": 0.9963
+  },
+  {
+   "epoch": 7,
+   "train_loss": 0.3165,
+   "train_acc": 1.0,
+   "val_acc": 0.9963
+  },
+  {
+   "epoch": 8,
+   "train_loss": 0.3154,
+   "train_acc": 1.0,
+   "val_acc": 1.0
+  },
+  {
+   "epoch": 9,
+   "train_loss": 0.3179,
+   "train_acc": 1.0,
+   "val_acc": 0.9963
+  },
+  {
+   "epoch": 10,
+   "train_loss": 0.3187,
+   "train_acc": 1.0,
+   "val_acc": 0.9963
+  },
+  {
+   "epoch": 11,
+   "train_loss": 0.3156,
+   "train_acc": 1.0,
+   "val_acc": 0.9963
+  },
+  {
+   "epoch": 12,
+   "train_loss": 0.3137,
+   "train_acc": 1.0,
+   "val_acc": 0.9963
+  },
+  {
+   "epoch": 13,
+   "train_loss": 0.3134,
+   "train_acc": 1.0,
+   "val_acc": 0.9963
+  },
+  {
+   "epoch": 14,
+   "train_loss": 0.3131,
+   "train_acc": 1.0,
+   "val_acc": 0.9963
+  },
+  {
+   "epoch": 15,
+   "train_loss": 0.3136,
+   "train_acc": 1.0,
+   "val_acc": 0.9963
+  },
+  {
+   "epoch": 16,
+   "train_loss": 0.3125,
+   "train_acc": 1.0,
+   "val_acc": 0.9963
+  },
+  {
+   "epoch": 17,
+   "train_loss": 0.3119,
+   "train_acc": 1.0,
+   "val_acc": 0.9963
+  },
+  {
+   "epoch": 18,
+   "train_loss": 0.3113,
+   "train_acc": 1.0,
+   "val_acc": 0.9963
+  },
+  {
+   "epoch": 19,
+   "train_loss": 0.3115,
+   "train_acc": 1.0,
+   "val_acc": 0.9963
+  },
+  {
+   "epoch": 20,
+   "train_loss": 0.3112,
+   "train_acc": 1.0,
+   "val_acc": 0.9963
+  },
+  {
+   "epoch": 21,
+   "train_loss": 0.311,
+   "train_acc": 1.0,
+   "val_acc": 0.9963
+  },
+  {
+   "epoch": 22,
+   "train_loss": 0.3108,
+   "train_acc": 1.0,
+   "val_acc": 0.9963
+  },
+  {
+   "epoch": 23,
+   "train_loss": 0.311,
+   "train_acc": 1.0,
+   "val_acc": 0.9963
+  },
+  {
+   "epoch": 24,
+   "train_loss": 0.3108,
+   "train_acc": 1.0,
+   "val_acc": 0.9963
+  },
+  {
+   "epoch": 25,
+   "train_loss": 0.3106,
+   "train_acc": 1.0,
+   "val_acc": 0.9963
+  }
+ ],
+ "weights": "E3_four_chains/results/classifier.pt"
+}

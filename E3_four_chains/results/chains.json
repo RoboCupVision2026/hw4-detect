@@ -1,0 +1,151 @@
+{
+ "direct": {
+  "map": {
+   "map50": 1.0,
+   "map50_95": 0.9969,
+   "per_class": {
+    "easternleaves_big": 1.0,
+    "easternleaves_small": 1.0,
+    "fish_silverpackage": 1.0,
+    "fish_yellowpackage": 1.0,
+    "iceredtea_1L": 1.0,
+    "iceredtea_500ml": 1.0,
+    "kuangquanshui_blue": 1.0,
+    "kuangquanshui_green": 1.0,
+    "latiao_big": 1.0,
+    "latiao_small": 1.0,
+    "milk_bottle": 1.0,
+    "milk_box": 1.0,
+    "noodles_bag": 1.0,
+    "noodles_pail": 1.0
+   }
+  },
+  "variant": {
+   "matched": 272,
+   "variant_acc": 1.0,
+   "family_acc": 1.0,
+   "per_orientation": {
+    "upright": 1.0,
+    "tilted": 1.0,
+    "horizontal": 1.0
+   },
+   "per_orientation_n": {
+    "upright": 197,
+    "tilted": 31,
+    "horizontal": 44
+   }
+  }
+ },
+ "coarse_family_map50": 1.0,
+ "cascade": {
+  "map": {
+   "map50": 1.0,
+   "map50_95": 0.9961,
+   "per_class": {
+    "easternleaves_big": 1.0,
+    "easternleaves_small": 1.0,
+    "fish_silverpackage": 1.0,
+    "fish_yellowpackage": 1.0,
+    "iceredtea_1L": 1.0,
+    "iceredtea_500ml": 1.0,
+    "kuangquanshui_blue": 1.0,
+    "kuangquanshui_green": 1.0,
+    "latiao_big": 1.0,
+    "latiao_small": 1.0,
+    "milk_bottle": 1.0,
+    "milk_box": 1.0,
+    "noodles_bag": 1.0,
+    "noodles_pail": 1.0
+   }
+  },
+  "variant": {
+   "matched": 272,
+   "variant_acc": 1.0,
+   "family_acc": 1.0,
+   "per_orientation": {
+    "upright": 1.0,
+    "tilted": 1.0,
+    "horizontal": 1.0
+   },
+   "per_orientation_n": {
+    "upright": 197,
+    "tilted": 31,
+    "horizontal": 44
+   }
+  }
+ },
+ "color_rule": {
+  "map": {
+   "map50": 0.8281,
+   "map50_95": 0.8246,
+   "per_class": {
+    "easternleaves_big": 0.1518,
+    "easternleaves_small": 0.538,
+    "fish_silverpackage": 0.6931,
+    "fish_yellowpackage": 0.8696,
+    "iceredtea_1L": 0.8515,
+    "iceredtea_500ml": 0.8696,
+    "kuangquanshui_blue": 1.0,
+    "kuangquanshui_green": 1.0,
+    "latiao_big": 1.0,
+    "latiao_small": 1.0,
+    "milk_bottle": 0.8183,
+    "milk_box": 0.802,
+    "noodles_bag": 1.0,
+    "noodles_pail": 1.0
+   }
+  },
+  "variant": {
+   "matched": 272,
+   "variant_acc": 0.8824,
+   "family_acc": 1.0,
+   "per_orientation": {
+    "upright": 0.8376,
+    "tilted": 1.0,
+    "horizontal": 1.0
+   },
+   "per_orientation_n": {
+    "upright": 197,
+    "tilted": 31,
+    "horizontal": 44
+   }
+  }
+ },
+ "geometry_rule": {
+  "map": {
+   "map50": 0.6643,
+   "map50_95": 0.6611,
+   "per_class": {
+    "easternleaves_big": 0.2197,
+    "easternleaves_small": 0.1053,
+    "fish_silverpackage": 1.0,
+    "fish_yellowpackage": 1.0,
+    "iceredtea_1L": 1.0,
+    "iceredtea_500ml": 1.0,
+    "kuangquanshui_blue": 1.0,
+    "kuangquanshui_green": 0.505,
+    "latiao_big": 0.604,
+    "latiao_small": 0.7143,
+    "milk_bottle": 0.3597,
+    "milk_box": 0.4802,
+    "noodles_bag": 0.5708,
+    "noodles_pail": 0.7414
+   }
+  },
+  "variant": {
+   "matched": 272,
+   "variant_acc": 0.761,
+   "family_acc": 1.0,
+   "per_orientation": {
+    "upright": 0.7157,
+    "tilted": 0.8065,
+    "horizontal": 0.9318
+   },
+   "per_orientation_n": {
+    "upright": 197,
+    "tilted": 31,
+    "horizontal": 44
+   }
+  }
+ }
+}
