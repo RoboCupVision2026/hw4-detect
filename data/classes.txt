@@ -1,0 +1,8 @@
+coke_bottle
+sprite_bottle
+tea_bottle
+blue_bottle
+red_water_bottle
+green_water_bottle
+red_chip_can
+pink_chip_can
