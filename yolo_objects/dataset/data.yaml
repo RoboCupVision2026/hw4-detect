@@ -1,0 +1,12 @@
+path: "/home/user/yolo_objects/dataset"
+train: images/train
+val: images/val
+test: images/test
+names:
+  0: milk_tea_yellow
+  1: milk_tea_green
+  2: nouri_orange
+  3: nouri_red
+  4: shampoo
+  5: seeds
+  6: mint
