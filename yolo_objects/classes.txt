@@ -1,0 +1,7 @@
+milk_tea_yellow
+milk_tea_green
+nouri_orange
+nouri_red
+shampoo
+seeds
+mint
