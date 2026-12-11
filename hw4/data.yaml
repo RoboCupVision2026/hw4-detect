@@ -1,0 +1,16 @@
+names:
+  0: 农夫山泉
+  1: 可口可乐
+  2: 百事可乐
+  3: 雪碧
+  4: 芬达
+  5: 冰红茶
+  6: 尖叫
+  7: 旺仔牛奶
+  8: 红牛
+  9: 王老吉
+  10: 乐事原味
+  11: 乐事番茄味
+path: data/all
+train: train/images
+val: val/images
