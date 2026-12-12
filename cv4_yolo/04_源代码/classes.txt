@@ -1,0 +1,13 @@
+water_kunlun
+water_nongfu_red
+water_nongfu_green
+pepsi_bottle
+pepsi_can
+assam_tea
+oolong_tea
+chips_tomato
+chips_original
+chips_bolognese
+noodles
+sachima
+shampoo
