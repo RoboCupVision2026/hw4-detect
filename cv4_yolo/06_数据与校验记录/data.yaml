@@ -1,0 +1,18 @@
+# Dataset root is the directory containing this YAML.
+train: images/train
+val: images/val
+test: images/test
+names:
+  0: water_kunlun
+  1: water_nongfu_red
+  2: water_nongfu_green
+  3: pepsi_bottle
+  4: pepsi_can
+  5: assam_tea
+  6: oolong_tea
+  7: chips_tomato
+  8: chips_original
+  9: chips_bolognese
+  10: noodles
+  11: sachima
+  12: shampoo

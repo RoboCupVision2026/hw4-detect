@@ -1,0 +1,12 @@
+{
+  "data_validation": "passed: 591 train / 66 val / 64 test",
+  "syntax": "passed",
+  "initialization": "YOLO11s COCO pretrained, 80 classes (weights not bundled)",
+  "initialization_load": "passed",
+  "training_target": 13,
+  "rtx5060_cuda_test": "training on RTX 5060 CUDA:0 passed; see train_console.log",
+  "default_batch": 8,
+  "imgsz": 640,
+  "epochs": 120,
+  "amp": true
+}

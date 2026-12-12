@@ -1,0 +1,6 @@
+# GPU 用户请先按 https://pytorch.org 安装与 CUDA 匹配的 torch/torchvision
+ultralytics==8.4.226
+torch>=2.14
+torchvision>=0.29
+opencv-python>=4.10
+pyyaml>=6.0
