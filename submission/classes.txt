@@ -1,0 +1,8 @@
+water_qinling
+water_cibao
+cola
+milk
+yogurt
+shampoo
+thermos
+water_nongfu
