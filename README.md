@@ -1,32 +1,101 @@
-# 视觉组第 4 次作业 · 日常物品目标检测
+# RoboCup 视觉识别项目 - 产品检测 (Product Detection)
 
-这是视觉组最后一次作业，满分 **20 分**。训练一个日常物品检测模型，从竖直摆放的矿泉水开始。鼓励大家完成基础检测后，继续尝试更多物品类别、同类商品的不同款式和摆放角度，并在实际场景中测试模型，争取更多加分。
+本项目基于 **YOLOv8** 框架，专门用于 RoboCup 比赛中的物体识别任务（如：洗发水、饼干等超市货架物品的自动检测与定位）。
 
-## 评分标准
+-----
 
-| 评分项 | 要求 | 分值 |
-| --- | --- | ---: |
-| 基础检测 | 能检测竖直摆放的矿泉水瓶。 | 5 分 |
-| 新增物品类别 | 在矿泉水之外，每多检测一类物品加 1 分，例如可乐、雪碧、洗发水、薯片。 | 最高 5 分 |
-| 区分同类商品的不同款式 | 对同一类物品，能区分不同品牌、包装或口味。以该类的第一款为基准，每多区分一款加 2 分。 | 合计最高 4 分 |
-| 多角度检测 | 各参评物品旋转到不同角度时均能被检测到，例如竖放、倾斜、横放和倒置。 | 4 分 |
-| 实际检测效果 | 根据复杂背景、不同距离和多物品同框时的实际表现评判，关注漏检、误检和类别判断是否准确。表现好可获加分。 | 最高 2 分 |
-| **总分** | | **20 分** |
+## 🎬 视频demo
 
-例如，新增薯片类别可加 1 分。如果模型还能在画面中区分原味和烧烤味薯片，可再加 2 分。能区分农夫山泉红瓶和绿瓶属于矿泉水类别下的款式加分，也可加 2 分。两项款式加分合计已达到 4 分上限。
+<video src="https://github.com/Robocup2025/Shichengqi_Robocup/blob/main/demo_1.mp4" width="800" controls></video>
 
-## 提交材料
+<!-- 响应式版本 -->
+<div align="center">
+  <video src="assets/demo.mp4" width="80%" controls>
+    <p>您的浏览器不支持HTML5视频，请<a href="assets/demo.mp4">下载视频</a>观看。</p>
+  </video>
+</div>
 
-1. **模型文件**。提交训练完成、可用于检测的模型权重或导出文件。
-2. **说明文档**。写清模型的运行方法、支持的物品类别和同类款式、已覆盖的摆放角度和测试场景，以及实际检测效果。可对照评分表说明已实现的功能。
-3. **演示视频（Demo）**。录制模型的实际检测画面，展示说明文档中列出的主要功能。
+## 📂 项目结构 (Project Structure)
 
-## 演示视频要求
+```text
+robocup/
+├── yolo_task/
+│   ├── scripts/
+│   │   └── train.py           # 训练启动脚本
+│   │   └── split_dataset.py   # 划分训练集和数据集脚本
+│   │   └── predict_camera.py  # 调用摄像头取流脚本
+│   │   └── extract_frames.py  # 抽帧制作初始数据集
+│   └── datasets/
+│       └── my_products/       # 数据集目录
+│           ├── data.yaml      # 数据集配置文件
+│           ├── images/        # 训练和验证图片
+│           └── labels/        # YOLO格式标签 (.txt)
+├── runs/                      # 训练结果 (模型权重、曲线图)
+├── yolov8s.pt                 # 预训练权重
+└── README.md
+```
 
-**每个检测结果都要在画面中显示目标框、物品名称和置信度。** 展示同类商品的区分能力时，名称应能看出具体品牌、包装或口味，例如 `农夫山泉红瓶 0.96`。
+-----
 
-建议从竖直摆放的矿泉水开始，再展示新增类别、同类款式和不同摆放角度。为便于评估实际检测效果，建议在视频中包含以下场景。
+## 🛠️ 环境要求 (Environment Setup)
 
-- **复杂背景**。在有其他杂物或较多纹理的背景下检测目标。
-- **不同距离**。展示同一目标在近处和远处的检测效果。
-- **多物品同框**。将几种物品同时放入画面，展示各自的检测框、名称和置信度。
+### 1\. 硬件要求
+
+  * **GPU**: NVIDIA GeForce RTX 4060 (Laptop)
+  * **Driver**: CUDA 12.7 Supported (Installed CUDA 12.1 for PyTorch compatibility)
+
+### 2\. 软件依赖
+
+推荐使用 Conda 创建纯净环境：
+
+```bash
+conda create -n yolo_gpu python=3.10 -y
+conda activate yolo_gpu
+
+# 安装支持 GPU 加速的 PyTorch (CUDA 12.1)
+pip install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cu121
+
+# 安装 YOLOv8 核心库及依赖
+pip install ultralytics
+```
+
+-----
+
+## 🚀 快速开始 (Quick Start)
+
+### 1\. 数据标注
+
+使用 `labelImg` 进行标注。确保类别顺序与 `data.yaml` 一致。
+
+```bash
+# 启动标注工具
+labelImg
+```
+
+*注意：请确保选择 **YOLO** 模式，并检查 `classes.txt`。*
+
+### 2\. 模型训练
+
+运行脚本开始训练。由于已配置 GPU 环境，系统将自动调用 RTX 4060。
+
+```bash
+python yolo_task/scripts/train.py
+```
+
+-----
+
+## 📊 数据集配置 (Dataset Configuration)
+
+`yolo_task/datasets/my_products/data.yaml` 示例：
+
+```yaml
+# data.yaml
+train: images/train
+val: images/val
+
+# 类别数量
+nc: 7
+
+# 类别名称（必须和您的标注一致！）
+names: ['cookie', 'chip', 'cola', 'orange_juice','shampoo','red_bottle_water','green_bottle_water']
+```
