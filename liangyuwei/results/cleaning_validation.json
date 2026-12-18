@@ -1,0 +1,23 @@
+{
+  "decoded_frames": 508,
+  "first_pass_candidates": 108,
+  "clean_new_training_images": 73,
+  "new_classes": {
+    "8": 39,
+    "9": 34
+  },
+  "new_pepsi_can_boxes": 32,
+  "quarantined_ambiguous_occlusion": 12,
+  "second_pass_duplicates": 17,
+  "excluded_motion_blur": 6,
+  "merged_images": 721,
+  "merged_splits": {
+    "train": 591,
+    "val": 66,
+    "test": 64
+  },
+  "original_noodles_corrections_preserved": 58,
+  "new_video_leakage_into_validation_or_test": false,
+  "old_dataset_exact_duplicate_groups": 0,
+  "checks": "passed"
+}
