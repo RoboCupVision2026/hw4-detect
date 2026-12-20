@@ -1,0 +1,6 @@
+# 请先按照说明文档安装适用于本机的 PyTorch 和 torchvision。
+ultralytics==8.4.14
+imageio-ffmpeg==0.6.0
+numpy==1.26.4
+opencv-python==4.11.0.86
+Pillow>=10
