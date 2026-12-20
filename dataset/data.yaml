@@ -1,0 +1,12 @@
+train: images/train
+val: images/val
+test: images/test
+names:
+  0: assam_milk_tea
+  1: matcha_drink
+  2: chocolate_drink
+  3: yili_skim_milk
+  4: buffalo_milk
+  5: tissue_pack
+  6: laundry_detergent
+  7: mouse
