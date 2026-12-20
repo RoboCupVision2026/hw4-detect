@@ -1,0 +1,6 @@
+path: "/home/verity_cg/yolo_objects/dataset"
+train: images/train
+val: images/val
+test: images/test
+names:
+  0: QingTiMoLi
