@@ -1,0 +1,7 @@
+pen_black
+pen_blue
+bread_g
+bread_b
+exercise_book
+water
+power_bank
