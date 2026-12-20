@@ -1,0 +1,17 @@
+批次,集合,入选张数,标注类别,拍摄场景及原文件名
+s01,train,16,chocolate_drink,木桌棕瓶为主：yinliao1.mp4；与 s13 和 s14 同场景
+s02,train,26,laundry_detergent mouse tissue_pack,木椅鼠标纸巾洗衣液同框：together.mp4；同场景归训练
+s03,train,21,yili_skim_milk,木椅伊利脱脂纯牛奶横放：milk1.mp4；与 s15 和 s17 同场景
+s09,val,20,assam_milk_tea chocolate_drink matcha_drink mouse,书桌 s09.mp4：奶茶、抹茶味饮料、巧克力味饮料和鼠标；与 s10–s12 背景相似
+s10,val,20,buffalo_milk laundry_detergent tissue_pack yili_skim_milk,书桌 s10.mp4：两款牛奶、纸巾、洗衣液和边缘鼠标
+s11,test,20,assam_milk_tea buffalo_milk mouse yili_skim_milk,书桌 s11.mp4：奶茶、两款牛奶和鼠标；换位远近多角度
+s12,test,20,chocolate_drink laundry_detergent matcha_drink mouse tissue_pack,书桌 s12.mp4：抹茶味饮料、巧克力味饮料、纸巾、洗衣液和边缘鼠标
+s13,train,16,matcha_drink,木桌绿瓶为主：yinliao2.mp4；与 s01 和 s14 同场景
+s14,train,13,chocolate_drink matcha_drink,木桌两瓶同框：yinliao1and2.mp4；与 s01 和 s13 同场景
+s15,train,39,buffalo_milk yili_skim_milk,木椅水牛奶与两款同框：milk2.mp4；与 s03 和 s17 同场景
+s16,train,2,,书桌背景：bg1.mp4；与 s01 同场景，中心裁剪排除两侧饮料和鼠标
+s17,train,6,,木椅背景：bg2.mp4；与 s03 和 s15 同场景
+s18,train,29,buffalo_milk chocolate_drink matcha_drink mouse yili_skim_milk,书桌鼠标及桌边其他物品：mice.mp4；同场景归训练
+s19,train,27,laundry_detergent,木椅洗衣液：xiyiye.mp4；同场景归训练
+s20,train,34,assam_milk_tea,瓷砖背景奶茶：yinliao3.mp4
+s21,train,29,tissue_pack,木椅纸巾：zhijin.mp4；同场景归训练
