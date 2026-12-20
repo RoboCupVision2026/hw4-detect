@@ -1,0 +1,13 @@
+path: "/home/dengyuhan/yolo_objects/dataset"
+train: images/train
+val: images/val
+test: images/test
+nc: 7
+names:
+  0: pen_black
+  1: pen_blue
+  2: bread_g
+  3: bread_b
+  4: exercise_book
+  5: water
+  6: power_bank
