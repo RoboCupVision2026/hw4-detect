@@ -1,0 +1,8 @@
+assam_milk_tea
+matcha_drink
+chocolate_drink
+yili_skim_milk
+buffalo_milk
+tissue_pack
+laundry_detergent
+mouse
