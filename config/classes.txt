@@ -1,0 +1,9 @@
+red_water
+green_water
+cola
+sprite
+shampoo
+chips_original
+chips_tomato
+iced_tea
+jelly

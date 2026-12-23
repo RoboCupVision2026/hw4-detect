@@ -1,0 +1,7 @@
+raw/
+frames/
+dataset/
+newdataset*/
+runs/
+__pycache__/
+*.pyc
