@@ -1,0 +1,14 @@
+# 数据集根目录，按实际位置修改；train/val 为子目录
+path: ../dataset
+train: train
+val: val
+nc: 8
+names:
+  0: red_water
+  1: green_water
+  2: cola
+  3: sprite
+  4: shampoo
+  5: chips_original
+  6: chips_tomato
+  7: iced_tea
