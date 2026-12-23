@@ -1,0 +1,8 @@
+water_red
+water_green
+assam_original
+assam_green
+thermos
+book
+body_wash
+toothpaste
