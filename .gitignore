@@ -1,0 +1,9 @@
+.venv/
+runs/
+__pycache__/
+*.pyc
+data/
+videos/
+models/
+logs/
+/yolo11n.pt
